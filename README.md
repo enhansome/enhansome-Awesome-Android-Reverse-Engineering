@@ -71,7 +71,7 @@ Awesome-Android-Reverse-Engineering is an amazing list for people who work in ta
 
 ### Static Analysis Tools
 
-* [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,372 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Supports both static and dynamic analysis for Android app security testing.
+* [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,384 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Supports both static and dynamic analysis for Android app security testing.
 * [QARK](https://github.com/linkedin/qark) ⭐ 3,394 | 🐛 79 | 🌐 Python | 📅 2024-01-16 - An open-source tool for automatic Android app vulnerability scanning.
 * [Quark Engine](https://github.com/quark-engine/quark-engine) ⭐ 1,750 | 🐛 80 | 🌐 Python | 📅 2026-11-26 - Integrates various tools as Quark Script APIs for mobile security research.
 * [AndroBugs Framework](https://github.com/AndroBugs/AndroBugs_Framework) ⚠️ Archived - Analyzes and scans Android apps for security issues.
@@ -86,13 +86,13 @@ Awesome-Android-Reverse-Engineering is an amazing list for people who work in ta
 #### De-Obfuscation
 
 * [simplify](https://github.com/CalebFenton/simplify) ⭐ 4,685 | 🐛 33 | 🌐 Kotlin | 📅 2026-11-08 - Android virtual machine and deobfuscator.
-* [deoptfuscator](https://github.com/Gyoonus/deoptfuscator) ⭐ 480 | 🐛 11 | 🌐 C++ | 📅 2022-06-16 - Tool for deobfuscating apps using control-flow obfuscation.
+* [deoptfuscator](https://github.com/Gyoonus/deoptfuscator) ⭐ 481 | 🐛 11 | 🌐 C++ | 📅 2022-06-16 - Tool for deobfuscating apps using control-flow obfuscation.
 * [☆ Obfu\[DE\]scate](https://github.com/user1342/Obfu-DE-Scate) ⭐ 200 | 🐛 1 | 🌐 Python | 📅 2024-04-13 - De-obfuscation tool that uses fuzzy comparison logic.
 * [TinySmaliEmulator](https://github.com/amoulu/TinySmaliEmulator) ⭐ 104 | 🐛 0 | 🌐 Python | 📅 2017-07-12 - Minimalist smali emulator for "decrypting" obfuscated strings.
 
 ### Dynamic Analysis Tools
 
-* [Drozer](https://github.com/WithSecureLabs/drozer) ⭐ 4,657 | 🐛 9 | 🌐 Python | 📅 2026-04-08 - Framework for Android security testing with dynamic analysis features.
+* [Drozer](https://github.com/WithSecureLabs/drozer) ⭐ 4,658 | 🐛 9 | 🌐 Python | 📅 2026-04-08 - Framework for Android security testing with dynamic analysis features.
 * [AutoDroid](https://github.com/user1342/AutoDroid) ⭐ 167 | 🐛 0 | 🌐 Python | 📅 2024-04-14 - Mass APK gathering and analysis tool.
 * [jtrace](http://newandroidbook.com/tools/jtrace.html) - Similar to strace, but for Android system calls.
 * [sesearch](https://linux.die.net/man/1/sesearch) - Command line tool for querying SELinux policies.
@@ -103,7 +103,7 @@ Awesome-Android-Reverse-Engineering is an amazing list for people who work in ta
   * [Wireshark](https://www.wireshark.org/) - Open-source network protocol analyzer.
   * [MITMProxy](https://mitmproxy.org/) - Man-in-the-middle proxy for analyzing network traffic.
 * **Dynamic Instrumentation:**
-  * [☆ Objection](https://github.com/sensepost/objection) ⭐ 9,541 | 🐛 58 | 🌐 Python | 📅 2026-10-27 - Runtime exploration tool to bypass app security controls.
+  * [☆ Objection](https://github.com/sensepost/objection) ⭐ 9,542 | 🐛 58 | 🌐 Python | 📅 2026-10-27 - Runtime exploration tool to bypass app security controls.
   * [RMS Runtime Mobile Security](https://github.com/m0bilesecurity/RMS-Runtime-Mobile-Security) ⭐ 3,154 | 🐛 12 | 🌐 JavaScript | 📅 2026-10-12 - Frida web interface.
   * [jnitrace](https://github.com/chame1eon/jnitrace) ⭐ 1,866 | 🐛 20 | 🌐 TypeScript | 📅 2023-07-18 - Frida-based JNI API tracer.
   * [☆ FriDump](https://github.com/Nightbringer21/fridump) ⭐ 863 | 🐛 27 | 🌐 Python | 📅 2024-08-07 - Uses Frida to dump memory of running apps.
@@ -113,18 +113,18 @@ Awesome-Android-Reverse-Engineering is an amazing list for people who work in ta
 
 ### Decompilers
 
-* [☆ JADX](https://github.com/skylot/jadx) ⭐ 52,078 | 🐛 474 | 🌐 Java | 📅 2026-11-25 - Decompiles APKs into Java source code.
-* [FernFlower](https://github.com/JetBrains/intellij-community/tree/master/plugins/java-decompiler/engine) ⭐ 20,764 | 🐛 171 | 🌐 Java | 📅 2026-11-28 - Analytical decompiler for Java.
+* [☆ JADX](https://github.com/skylot/jadx) ⭐ 52,099 | 🐛 474 | 🌐 Java | 📅 2026-11-25 - Decompiles APKs into Java source code.
+* [FernFlower](https://github.com/JetBrains/intellij-community/tree/master/plugins/java-decompiler/engine) ⭐ 20,768 | 🐛 171 | 🌐 Java | 📅 2026-11-29 - Analytical decompiler for Java.
 * [DEX2JAR](https://github.com/pxb1988/dex2jar) ⭐ 13,156 | 🐛 378 | 🌐 Java | 📅 2024-07-21 - Converts DEX files to JAR files.
 * [Cfr](https://github.com/leibnitz27/cfr) ⭐ 2,760 | 🐛 151 | 🌐 Java | 📅 2026-06-04 - Supports decompilation of Android APK files.
-* [Procyon](https://github.com/mstrobel/procyon) ⭐ 1,229 | 🐛 59 | 🌐 Java | 📅 2026-11-16 - Suite of Java decompilation tools.
+* [Procyon](https://github.com/mstrobel/procyon) ⭐ 1,229 | 🐛 57 | 🌐 Java | 📅 2026-11-16 - Suite of Java decompilation tools.
 * [☆ Apktool](https://ibotpeaches.github.io/Apktool/) - Popular tool for decompiling/recompiling APK files.
 * [JDGui](http://java-decompiler.github.io/) - Graphical utility to view Java source from class files.
 * [IDA Pro](https://hex-rays.com/ida-pro/) - Commercial disassembler and debugger.
 * [☆ Ghidra](https://ghidra-sre.org/) - Free and open-source SRE framework.
 * **Additional Decompilers:**
-  * [Androguard](https://github.com/androguard/androguard) ⭐ 6,466 | 🐛 5 | 🌐 Python | 📅 2026-10-25 - Analyzes and reverse engineers Android apps.
-  * [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) ⭐ 4,756 | 🐛 5 | 🌐 C++ | 📅 2026-10-28 - Qt-based IDE for reverse-engineering APKs.
+  * [Androguard](https://github.com/androguard/androguard) ⭐ 6,467 | 🐛 5 | 🌐 Python | 📅 2026-10-25 - Analyzes and reverse engineers Android apps.
+  * [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) ⭐ 4,755 | 🐛 5 | 🌐 C++ | 📅 2026-10-28 - Qt-based IDE for reverse-engineering APKs.
   * [show-java](https://github.com/niranjan94/show-java) ⭐ 792 | 🐛 53 | 🌐 Kotlin | 📅 2023-01-04 - APK, JAR & Dex decompiler.
   * [apk2gold](https://github.com/lxdvs/apk2gold) ⭐ 704 | 🐛 18 | 🌐 Shell | 📅 2024-03-05 - Decompiles Android apps to Java (note: may be outdated).
   * [AndroidProjectCreator](https://github.com/ThisIsLibra/AndroidProjectCreator) ⭐ 394 | 🐛 8 | 🌐 Java | 📅 2023-09-18 - Converts APKs to Android Studio projects.
@@ -142,7 +142,7 @@ Awesome-Android-Reverse-Engineering is an amazing list for people who work in ta
 
 ### Documentation
 
-* [Android Reverse Engineering Challenges](https://github.com/apsdehal/awesome-ctf#reverse-engineering) ⭐ 12,032 | 🐛 75 | 🌐 JavaScript | 📅 2024-07-22 - Curated list of reverse engineering challenges and CTFs.
+* [Android Reverse Engineering Challenges](https://github.com/apsdehal/awesome-ctf#reverse-engineering) ⭐ 12,036 | 🐛 75 | 🌐 JavaScript | 📅 2024-07-22 - Curated list of reverse engineering challenges and CTFs.
 * [Android Security Documentation](https://source.android.com/docs/security) - Official Google documentation on Android security.
 * [AndroidXref](http://androidxref.com/) - Open code search for Android source.
 * [APKMirror](https://www.apkmirror.com/) - Repository of APKs from the Play Store and user uploads.
@@ -165,7 +165,7 @@ Awesome-Android-Reverse-Engineering is an amazing list for people who work in ta
 ## Misc
 
 * [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer) ⭐ 2,818 | 🐛 11 | 🌐 Java | 📅 2023-10-30 - CLI tool for signing and zip aligning APKs.
-* [LADB](https://github.com/tytydraco/LADB) ⭐ 2,491 | 🐛 58 | 🌐 Kotlin | 📅 2026-07-26 - Local ADB shell for Android.
+* [LADB](https://github.com/tytydraco/LADB) ⭐ 2,492 | 🐛 58 | 🌐 Kotlin | 📅 2026-07-26 - Local ADB shell for Android.
 * [Broken Droid Factory](https://github.com/user1342/Broken-Droid-Factory) ⭐ 50 | 🐛 0 | 🌐 Python | 📅 2024-04-14 - Generates pseudo-random vulnerable Android apps for training.
 * [RUNIC tamper detection demo](https://github.com/user1342/RUNIC) ⭐ 18 | 🐛 0 | 🌐 Java | 📅 2024-04-13 - Demo for understanding Android tamper detection and integrity systems.
 
@@ -198,4 +198,4 @@ This project is licensed under the MIT License - see the LICENSE.md file for det
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
